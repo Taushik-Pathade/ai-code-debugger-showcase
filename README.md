@@ -1,67 +1,55 @@
-# ⚡ CodeFix AI
-### Understand the bug. Fix the code. Ship with confidence.
+# ⚡ AI Code Debugger
+### Find bugs. Understand code. Debug smarter.
 
-<!-- ===================== BANNER ===================== -->
+<!-- =============== BANNER =============== -->
 <p align="center">
-  <img width="1536" height="1024" alt="AI Code Debugger Showcase" src="https://github.com/user-attachments/assets/97c70eb3-9ed7-475e-a743-77eee46bf166" />
+<img width="1536" height="1024" alt="AI Code Debugger Showcase" src="https://github.com/user-attachments/assets/32e6d83d-2dd4-44ff-a1af-63ae3428a925" />
+
 </p>
 
 <p align="center">
-  <b>AI-powered codebase debugging that understands your project, not just your error message.</b>
+  <b>An AI-powered debugging assistant that helps developers understand errors, analyze code, and find solutions faster.</b>
 </p>
 
 <p align="center">
-  <a href="https://ai-code-debugger-v2.vercel.app">
-    🚀 Live Demo
-  </a>
+  <a href="https://ai-code-debugger-v2.vercel.app">🚀 Live Demo</a>
   &nbsp;•&nbsp;
-  <a href="#-how-it-works">
-    ⚙️ How It Works
-  </a>
+  <a href="#-features">✨ Features</a>
   &nbsp;•&nbsp;
-  <a href="#-features">
-    ✨ Features
-  </a>
+  <a href="#-how-it-works">⚙️ How It Works</a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js" />
-  <img src="https://img.shields.io/badge/AI-Gemini-blue?logo=google" />
-  <img src="https://img.shields.io/badge/RAG-Enabled-purple" />
-  <img src="https://img.shields.io/badge/Status-Live-success" />
+  <img src="https://img.shields.io/badge/AI-Google_Gemini-blue" />
+  <img src="https://img.shields.io/badge/RAG-Powered-purple" />
+  <img src="https://img.shields.io/badge/Deployment-Vercel-success" />
 </p>
 
 ---
 
-<!-- ===================== DEMO PREVIEW ===================== -->
-## 🎬 See CodeFix AI in Action
+## 🎬 Meet Your Debugging Assistant
 
-<!-- Replace with your demo GIF -->
-<!-- <p align="center"><img src="assets/demo.gif" width="100%" /></p> -->
+<!-- Add your demo GIF here -->
+<!-- ![AI Code Debugger Demo](assets/demo.gif) -->
 
-> 🧑‍💻 Upload your codebase.  
-> 🔍 Let AI understand the context.  
-> 🐛 Find the problem.  
-> 💡 Get actionable solutions.
+Debugging can be frustrating.
 
-Debugging shouldn't feel like searching for a needle in an entire codebase.
+You encounter an error, search through multiple files, try random fixes, and sometimes end up creating three new bugs while fixing one.
 
-CodeFix AI transforms code debugging into a context-aware experience by combining codebase analysis, semantic search, and AI reasoning.
+**AI Code Debugger makes that process smarter.**
+
+Upload your codebase, describe the issue, and let AI analyze your code to help identify potential root causes and suggest solutions.
 
 ---
 
-## 🤔 The Problem
+## 💡 What Is AI Code Debugger?
 
-Traditional AI coding assistants often lack the complete context of your project.
+AI Code Debugger is a web-based AI tool designed to assist developers in debugging their applications.
 
-You paste an error.  
-You paste a file.  
-You explain your architecture.  
-You repeat yourself.
+Instead of analyzing isolated snippets, it can work with an uploaded project, extract source files, process relevant code, and use AI to provide context-aware debugging assistance.
 
-**What if your AI could understand your codebase before you even ask the question?**
-
-That's the idea behind CodeFix AI.
+The project evolved from a simple ZIP-based AI debugging tool into a more advanced codebase-aware debugging experience.
 
 ---
 
@@ -72,28 +60,13 @@ That's the idea behind CodeFix AI.
 <td width="50%">
 
 ### 📦 Codebase Upload
-Upload your project as a ZIP file and let CodeFix AI analyze its structure and source files.
+Upload your project in ZIP format and get started without manually pasting files.
 
 </td>
 <td width="50%">
 
-### 🧠 Context-Aware AI
-Uses semantic embeddings and retrieval to provide relevant code context to the AI.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🐛 Intelligent Debugging
-Analyze bugs, errors, unexpected behavior, and potential issues with project-aware context.
-
-</td>
-<td width="50%">
-
-### 💡 Actionable Explanations
-Receive understandable explanations, possible root causes, and suggested fixes.
+### 🧠 AI-Powered Analysis
+Use Google's Gemini models to investigate bugs, errors, and unexpected code behavior.
 
 </td>
 </tr>
@@ -101,14 +74,29 @@ Receive understandable explanations, possible root causes, and suggested fixes.
 <tr>
 <td width="50%">
 
-### 🔎 Semantic Code Search
-Retrieve relevant code chunks based on meaning rather than relying only on exact keyword matches.
+### 🔍 Context-Aware Debugging
+Analyze relevant code context instead of relying entirely on isolated error messages.
 
 </td>
 <td width="50%">
 
-### ⚡ Simple Workflow
-From uploading your codebase to receiving debugging insights—all through a clean interface.
+### 🧩 Semantic Code Retrieval
+Use embeddings and similarity-based retrieval to identify code relevant to the debugging problem.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 💬 Explain the Problem
+Get explanations of possible causes in language developers can understand.
+
+</td>
+<td width="50%">
+
+### 💡 Suggested Solutions
+Receive potential fixes and recommendations to help investigate and resolve issues.
 
 </td>
 </tr>
@@ -116,219 +104,184 @@ From uploading your codebase to receiving debugging insights—all through a cle
 
 ---
 
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|---|---|
-| Next.js 16 | Application framework |
-| React | User interface |
-| TypeScript | Type-safe development |
-| Google Gemini | AI-powered reasoning and analysis |
-| `@google/genai` | Gemini integration |
-| Transformers.js | Local embedding generation |
-| `all-MiniLM-L6-v2` | Semantic code embeddings |
-| RAG | Context retrieval and augmentation |
-| ZIP processing | Codebase extraction and parsing |
-| Vercel | Deployment and hosting |
-
----
-
-## 🧠 How It Works
-
-CodeFix AI follows a codebase-aware retrieval workflow.
+## ⚙️ How It Works
 
 ```mermaid
 flowchart TD
-    A["📦 Upload ZIP Codebase"] --> B["📂 Extract & Parse Files"]
-    B --> C["✂️ Split Code into Chunks"]
+    A["📦 Upload Project ZIP"] --> B["📂 Extract Source Files"]
+    B --> C["🔎 Process Codebase"]
     C --> D["🧠 Generate Embeddings"]
-    D --> E["🔍 Retrieve Relevant Context"]
-    E --> F["🤖 Gemini AI Analysis"]
-    F --> G["🐛 Identify Potential Issues"]
-    G --> H["💡 Explanation & Suggested Fix"]
+    D --> E["📚 Retrieve Relevant Context"]
+    E --> F["🤖 AI Analysis with Gemini"]
+    F --> G["🐛 Identify Potential Root Cause"]
+    G --> H["💡 Explanation & Suggested Solution"]
 ```
 
-### The workflow
+### The debugging journey
 
-**01 — Upload**
+**01 — Upload your project**
 
-Upload your project as a ZIP file.
+Upload your application as a ZIP file.
 
-**02 — Understand**
+**02 — Process the code**
 
-The application extracts and processes supported project files.
+The application extracts and processes supported source files.
 
-**03 — Index**
+**03 — Understand the context**
 
-Source code is divided into smaller chunks and converted into semantic embeddings.
+Relevant code is organized and indexed to help the AI understand the project.
 
-**04 — Retrieve**
+**04 — Investigate the bug**
 
-Relevant code context is selected based on the debugging query.
+Describe the issue, error, or unexpected behavior you're experiencing.
 
-**05 — Analyze**
+**05 — AI reasoning**
 
-Gemini receives the problem alongside the retrieved code context.
+Gemini analyzes the problem alongside relevant code context.
 
-**06 — Resolve**
+**06 — Get insights**
 
-Get AI-generated debugging insights, explanations, and potential solutions.
+Receive explanations, potential root causes, and suggested solutions.
 
 ---
 
-## 🏗️ Architecture
-
-CodeFix AI combines retrieval-based context with generative AI.
+## 🏗️ Technical Architecture
 
 ```mermaid
 flowchart LR
-    U["👤 User"] --> UI["Next.js Interface"]
-    UI --> UP["ZIP Upload & Parser"]
-    UP --> CH["Code Chunking"]
-    CH --> EM["Embedding Model"]
-    EM --> DB["Vector Representations"]
-    Q["Debugging Query"] --> RET["Context Retrieval"]
-    DB --> RET
-    RET --> PROMPT["Context-Aware Prompt"]
-    PROMPT --> AI["Gemini AI"]
-    AI --> RES["Debugging Insights"]
-    RES --> UI
+    USER["👤 Developer"] --> APP["Next.js Application"]
+    APP --> UPLOAD["ZIP Upload"]
+    UPLOAD --> PARSER["File Extraction & Parsing"]
+    PARSER --> CHUNK["Code Chunking"]
+    CHUNK --> EMB["Embedding Generation"]
+    EMB --> RETRIEVE["Semantic Retrieval"]
+    QUERY["Debugging Query"] --> RETRIEVE
+    RETRIEVE --> CONTEXT["Relevant Code Context"]
+    CONTEXT --> GEMINI["Google Gemini"]
+    GEMINI --> RESULT["Debugging Explanation"]
+    RESULT --> APP
 ```
-
-### Why RAG?
-
-Instead of sending an entire codebase blindly to an AI model, retrieval helps identify the code sections most relevant to the current problem.
-
-This helps:
-
-- Reduce irrelevant context
-- Improve the relevance of AI responses
-- Work with larger codebases more efficiently
-- Ground debugging explanations in actual project files
 
 ---
 
-## 🚀 Getting Started
+## 🛠️ Tech Stack
 
-Want to try it?
-
-### 🌐 Live Application
-
-**[Launch CodeFix AI →](https://ai-code-debugger-v2.vercel.app)**
-
-### 🖥️ Local Setup
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd ai-code-debugger
-npm install
-npm run dev
-```
-
-Open:
-
-```text
-http://localhost:3000
-```
-
-### Environment Variables
-
-Create a `.env.local` file:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=your_supported_gemini_model
-```
-
-> 🔐 Keep your API keys private. Never commit credentials to GitHub.
+| Technology | Usage |
+|---|---|
+| Next.js 16 | Full-stack application |
+| React | Frontend UI |
+| TypeScript | Type safety |
+| Google Gemini | AI reasoning |
+| Google GenAI SDK | AI integration |
+| Transformers.js | Embedding generation |
+| MiniLM | Semantic embeddings |
+| RAG | Context-aware AI analysis |
+| ZIP Processing | Project extraction |
+| Vercel | Deployment |
 
 ---
 
-## 📸 Screenshots
+## 🔬 Version Evolution
 
-<!-- Add screenshots here when ready -->
+### V1 — AI Code Debugger
 
-<!--
+The initial version focused on making AI debugging simple.
+
+- Upload a ZIP codebase
+- Submit a debugging question
+- Analyze the project with AI
+- Get potential solutions and explanations
+
+### V2 — AI Code Debugger
+
+The improved version introduced a more context-aware analysis pipeline.
+
+- Improved codebase processing
+- Semantic embeddings
+- Code chunking
+- Context retrieval
+- RAG-based debugging
+- Improved analysis workflow
+- Better handling of larger projects
+
+> The goal of V2 was to move beyond simply sending code to an AI and build a debugging workflow that retrieves more relevant context before generating its response.
+
+---
+
+## 📸 Project Preview
+
+<!-- Replace these placeholders with screenshots -->
+
 ### Dashboard
-![Dashboard](assets/dashboard.png)
 
-### Code Analysis
-![Analysis](assets/analysis.png)
+<!-- ![Dashboard](assets/dashboard.png) -->
 
-### Debugging Results
-![Results](assets/results.png)
--->
+### Upload & Analysis
 
----
+<!-- ![Analysis](assets/analysis.png) -->
 
-## 🎯 Designed For
+### AI Debugging Results
 
-- Developers debugging unfamiliar codebases
-- Students learning how real projects work
-- Engineers investigating unexpected behavior
-- Developers looking for faster root-cause analysis
-- Anyone tired of explaining their entire project to an AI
+<!-- ![Results](assets/results.png) -->
 
 ---
 
-## 🔬 Engineering Challenges
+## 🎯 Who Is It For?
 
-### Context Management
-
-Large codebases cannot always be passed directly to an AI model. The application uses chunking and semantic retrieval to select relevant context.
-
-### Semantic Retrieval
-
-Embedding-based retrieval helps identify related code even when the user's query doesn't contain the exact variable or function name.
-
-### AI Reliability
-
-AI-generated debugging suggestions are not guaranteed to be correct. CodeFix AI helps investigate and understand potential problems, but suggested changes should always be reviewed and tested.
-
-### File Processing
-
-Uploaded codebases require controlled extraction and processing to avoid excessive resource consumption.
+- Developers troubleshooting bugs
+- Beginners learning unfamiliar code
+- Engineers working with existing codebases
+- Developers investigating errors across multiple files
+- Anyone who wants a second opinion while debugging
 
 ---
 
-## 📈 Project Highlights
+## 🧩 Engineering Challenges
 
-- Codebase-aware AI debugging
-- Retrieval-Augmented Generation (RAG)
-- Semantic search with embeddings
-- ZIP-based project analysis
-- Gemini-powered reasoning
-- Full-stack AI application
-- Deployed and accessible as a live web application
+**Managing codebase context**
+
+Large projects contain more code than can practically be passed into one AI request. Retrieving relevant sections helps improve efficiency and relevance.
+
+**Improving retrieval quality**
+
+Semantic search helps locate code related to the meaning of a debugging query, rather than relying exclusively on exact keyword matches.
+
+**Handling uploaded projects**
+
+ZIP processing requires file validation, extraction limits, and controlled processing to prevent oversized or unsupported projects from overwhelming the application.
+
+**AI reliability**
+
+AI-generated solutions can be incorrect. The tool is designed to assist debugging, not replace developer review, testing, or judgment.
 
 ---
 
 ## 🗺️ Roadmap
 
-- [ ] Multi-file dependency awareness
-- [ ] Better error trace analysis
-- [ ] Interactive code explanations
+- [ ] Better dependency and file relationship analysis
+- [ ] Stack trace understanding
+- [ ] Interactive debugging conversations
 - [ ] AI-generated patch previews
-- [ ] Improved retrieval ranking
-- [ ] Support for additional programming languages
-- [ ] More advanced code quality insights
+- [ ] Code quality analysis
+- [ ] Expanded language support
+- [ ] Improved context retrieval
 
 ---
 
-## 💭 The Idea Behind CodeFix AI
-
-> The best debugging assistant isn't the one that generates the fastest answer.
->
-> It's the one that understands **why your code behaves the way it does.**
-
-CodeFix AI is an experiment in making AI debugging more context-aware, useful, and developer-friendly.
-
----
+## 🚀 Try It
 
 <p align="center">
-  <b>Built for developers. Powered by AI. Made for better debugging. ⚡</b>
+
+### Stop guessing. Start debugging smarter.
+
+<a href="https://ai-code-debugger-v2.vercel.app">
+  <b>⚡ Launch AI Code Debugger</b>
+</a>
+
 </p>
 
+---
+
 <p align="center">
-  <a href="https://ai-code-debugger-v2.vercel.app">Try CodeFix AI</a>
+  Built with curiosity, code, and AI. ❤️
 </p>
