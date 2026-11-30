@@ -3,7 +3,8 @@
 
 <!-- =============== BANNER =============== -->
 <p align="center">
-<img width="1536" height="1024" alt="AI Code Debugger Showcase" src="https://github.com/user-attachments/assets/32e6d83d-2dd4-44ff-a1af-63ae3428a925" />
+<img width="1734" height="907" alt="ResumeAI_ Beat the ATS" src="https://github.com/user-attachments/assets/f55e0e27-37ef-4669-a515-b3e6f4397f04" />
+
 
 </p>
 
